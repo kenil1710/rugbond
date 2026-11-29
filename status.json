@@ -1,12 +1,12 @@
 {
  "keeper": "0xfEC989fC1176c5524C3b20ef2c09bca724d6BD4e",
- "started_at": "2026-11-29T07:58:08.001Z",
+ "started_at": "2026-11-29T08:53:49.786Z",
  "contracts": {
   "RugBond": {
    "address": "0x8295e5EE6dd5e74a2Ad4704B6025Ae4f2EcA1086",
    "last_run": {
-    "started_at": 1795939088,
-    "finished_at": 1795939089,
+    "started_at": 1795942429,
+    "finished_at": 1795942431,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -668,8 +668,8 @@
   "RugBondDemo": {
    "address": "0xFf72e30494D0026DE964870F04f4Fba84F3543CE",
    "last_run": {
-    "started_at": 1795939091,
-    "finished_at": 1795939091,
+    "started_at": 1795942432,
+    "finished_at": 1795942432,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -823,8 +823,8 @@
   "RugBond@0x24ff68A1": {
    "address": "0x24ff68A1adc70B9EA9eEE518a5f912ce65eb2CAE",
    "last_run": {
-    "started_at": 1795939092,
-    "finished_at": 1795939093,
+    "started_at": 1795942433,
+    "finished_at": 1795942433,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -1068,8 +1068,8 @@
   "RugBond@0x07ED5695": {
    "address": "0x07ED56951513d01B06f350476C4501015256aB2c",
    "last_run": {
-    "started_at": 1795939096,
-    "finished_at": 1795939096,
+    "started_at": 1795942436,
+    "finished_at": 1795942437,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -1570,8 +1570,8 @@
   "RugBondDemo@0xbaa8FD3e": {
    "address": "0xbaa8FD3ecdCef962A59cc71a335B81E0Cf9b5016",
    "last_run": {
-    "started_at": 1795939094,
-    "finished_at": 1795939094,
+    "started_at": 1795942435,
+    "finished_at": 1795942435,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -1610,8 +1610,8 @@
   "RugBondDemo@0x6dfF7cFE": {
    "address": "0x6dfF7cFEb1e4e13b7FAC28e0CDf7807a742b9dA6",
    "last_run": {
-    "started_at": 1795939097,
-    "finished_at": 1795939097,
+    "started_at": 1795942438,
+    "finished_at": 1795942438,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -1720,8 +1720,8 @@
   "RugBond@0x4D2a5e25": {
    "address": "0x4D2a5e250a419b1D1798E103F80A23aC5be59a23",
    "last_run": {
-    "started_at": 1795939099,
-    "finished_at": 1795939099,
+    "started_at": 1795942439,
+    "finished_at": 1795942439,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -2332,8 +2332,8 @@
   "RugBondDemo@0x3491AAC8": {
    "address": "0x3491AAC81ec96B05B50B25AD9F8b3CAeE7fF51b8",
    "last_run": {
-    "started_at": 1795939100,
-    "finished_at": 1795939101,
+    "started_at": 1795942440,
+    "finished_at": 1795942440,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -2503,8 +2503,8 @@
   "RugBond@0x42f22d3C": {
    "address": "0x42f22d3C3d782E678C0561217276be836cba93fb",
    "last_run": {
-    "started_at": 1795939102,
-    "finished_at": 1795939102,
+    "started_at": 1795942442,
+    "finished_at": 1795942442,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -3116,8 +3116,8 @@
   "RugBondDemo@0x40aB4103": {
    "address": "0x40aB41033194DFA35aeF2e7b295eFe3AF6ab5715",
    "last_run": {
-    "started_at": 1795939104,
-    "finished_at": 1795939104,
+    "started_at": 1795942443,
+    "finished_at": 1795942443,
     "resumed": 0,
     "bonds": 0,
     "pages": 0,
@@ -3257,42 +3257,10 @@
    "actions": []
   }
  },
- "finished_at": "2026-11-29T07:58:25.658Z",
+ "finished_at": "2026-11-29T08:54:04.892Z",
  "trigger": "schedule",
- "run_url": "https://github.com/kenil1710/rugbond/actions/runs/46240358988",
+ "run_url": "https://github.com/kenil1710/rugbond/actions/runs/46244743137",
  "history": [
-  {
-   "started_at": "2026-11-11T10:09:25.771Z",
-   "finished_at": "2026-11-11T10:17:40.071Z",
-   "trigger": "workflow_dispatch",
-   "run_url": "https://github.com/kenil1710/rugbond/actions/runs/43001179008",
-   "runs": {
-    "RugBond": {
-     "submitted": 8,
-     "done": 8,
-     "pages": 1,
-     "pages_failed": 0
-    },
-    "RugBondDemo": {
-     "submitted": 0,
-     "done": 0,
-     "pages": 1,
-     "pages_failed": 0
-    },
-    "RugBond@0x24ff68A1": {
-     "submitted": 0,
-     "done": 0,
-     "pages": 1,
-     "pages_failed": 0
-    },
-    "RugBond@0x07ED5695": {
-     "submitted": 7,
-     "done": 7,
-     "pages": 1,
-     "pages_failed": 0
-    }
-   }
-  },
   {
    "started_at": "2026-11-11T10:42:39.770Z",
    "finished_at": "2026-11-11T10:48:04.485Z",
@@ -9680,6 +9648,74 @@
    "finished_at": "2026-11-29T07:58:25.658Z",
    "trigger": "schedule",
    "run_url": "https://github.com/kenil1710/rugbond/actions/runs/46240358988",
+   "runs": {
+    "RugBond": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBondDemo": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBond@0x24ff68A1": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBond@0x07ED5695": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBondDemo@0xbaa8FD3e": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBondDemo@0x6dfF7cFE": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBond@0x4D2a5e25": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBondDemo@0x3491AAC8": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBond@0x42f22d3C": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    },
+    "RugBondDemo@0x40aB4103": {
+     "submitted": 0,
+     "done": 0,
+     "pages": 0,
+     "pages_failed": 1
+    }
+   }
+  },
+  {
+   "started_at": "2026-11-29T08:53:49.786Z",
+   "finished_at": "2026-11-29T08:54:04.892Z",
+   "trigger": "schedule",
+   "run_url": "https://github.com/kenil1710/rugbond/actions/runs/46244743137",
    "runs": {
     "RugBond": {
      "submitted": 0,
