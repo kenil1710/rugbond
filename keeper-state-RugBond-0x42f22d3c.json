@@ -825,26 +825,6 @@
  },
  "runs": [
   {
-   "started_at": 1795560387,
-   "finished_at": 1795560388,
-   "resumed": 0,
-   "bonds": 0,
-   "pages": 0,
-   "pages_failed": 1,
-   "heads_failed": 0,
-   "queued": 0,
-   "requeued": 0,
-   "submitted": 0,
-   "done": 0,
-   "already": 0,
-   "pending": 0,
-   "failed": 0,
-   "retry": 0,
-   "errors": [
-    "list_bonds 0: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.57.7"
-   ]
-  },
-  {
    "started_at": 1795580467,
    "finished_at": 1795580467,
    "resumed": 0,
@@ -1783,6 +1763,26 @@
    "errors": [
     "list_bonds 0: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.57.7"
    ]
+  },
+  {
+   "started_at": 1796590602,
+   "finished_at": 1796590603,
+   "resumed": 0,
+   "bonds": 0,
+   "pages": 0,
+   "pages_failed": 1,
+   "heads_failed": 0,
+   "queued": 0,
+   "requeued": 0,
+   "submitted": 0,
+   "done": 0,
+   "already": 0,
+   "pending": 0,
+   "failed": 0,
+   "retry": 0,
+   "errors": [
+    "list_bonds 0: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.57.7"
+   ]
   }
  ],
  "unprocessed": [
@@ -1792,8 +1792,8 @@
   }
  ],
  "last_run": {
-  "started_at": 1796577291,
-  "finished_at": 1796577291,
+  "started_at": 1796590602,
+  "finished_at": 1796590603,
   "resumed": 0,
   "bonds": 0,
   "pages": 0,
@@ -1816,7 +1816,7 @@
  "contract": "RugBond@0x42f22d3C",
  "address": "0x42f22d3C3d782E678C0561217276be836cba93fb",
  "keeper": "0xfEC989fC1176c5524C3b20ef2c09bca724d6BD4e",
- "saved_at": "2026-12-06T20:56:43.276Z",
+ "saved_at": "2026-12-06T20:56:43.396Z",
  "totals": {
   "actions": 36,
   "done": 36,
